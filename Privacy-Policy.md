@@ -1,0 +1,1 @@
+We collect crash report and log anonymized data from device in case there is any crash happened during the use of the app for debugging purpose. No other information is collected.
